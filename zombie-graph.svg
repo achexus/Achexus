@@ -221,7 +221,7 @@
 <line x1="0" y1="732" x2="980" y2="732" class="scanline" />
 <line x1="0" y1="736" x2="980" y2="736" class="scanline" />
 <text x="25" y="40" class="text-neon text-title">ACHEXUS SURVIVAL SYSTEM [CLASSIC]</text>
-<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 106</text>
+<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 107</text>
 <text x="25" y="95" class="text-neon text-info">RANK         : UNRANKED (LVL 7)</text>
 <text x="450" y="75" class="text-neon text-info">TOTAL XP     : 34 XP</text>
 <text x="450" y="95" class="text-neon text-info">STATUS       : 6 CLEARED / 24 INVADED</text>
@@ -561,7 +561,7 @@
 <rect x="505" y="381" width="20" height="20" class="past-1" />
 <rect x="505" y="405" width="20" height="20" class="past-1" />
 <rect x="505" y="429" width="20" height="20" class="past-1" />
-<rect x="505" y="453" width="20" height="20" class="game-invaded-1" />
+<rect x="505" y="453" width="20" height="20" class="past-1" />
 <rect x="505" y="477" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="333" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="357" width="20" height="20" class="game-survived-1" />
@@ -591,8 +591,8 @@
 <rect x="601" y="429" width="20" height="20" class="game-invaded-1" />
 <rect x="601" y="453" width="20" height="20" class="game-invaded-1" />
 <rect x="601" y="477" width="20" height="20" class="game-invaded-1" />
-<rect x="625" y="333" width="20" height="20" class="game-invaded-2 current-day" />
-<rect x="625" y="357" width="20" height="20" class="fog-of-war" />
+<rect x="625" y="333" width="20" height="20" class="game-invaded-1" />
+<rect x="625" y="357" width="20" height="20" class="game-invaded-2 current-day" />
 <rect x="625" y="381" width="20" height="20" class="fog-of-war" />
 <rect x="625" y="405" width="20" height="20" class="fog-of-war" />
 <rect x="625" y="429" width="20" height="20" class="fog-of-war" />
@@ -738,8 +738,8 @@
 </rect>
 
         <text y="685" class="text-neon text-info">
-            <animate attributeName="x" from="980" to="-7544" dur="47s" repeatCount="indefinite" />
-            CLOSE CALL ON 2026-11-21. PERIMETER BARELY SECURED. /// SECTOR 2026-11-22 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// HAND-TO-HAND COMBAT ON 2026-11-23. WE HOLD THE LINE. /// SECTOR 2026-11-24 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-25! /// CLOSE CALL ON 2026-11-26. PERIMETER BARELY SECURED. /// SECTOR 2026-11-27 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-11-28 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-29! /// MAYDAY! BARRICADES BREACHED ON 2026-11-30! /// HAND-TO-HAND COMBAT ON 2026-12-01. WE HOLD THE LINE. /// MAYDAY! BARRICADES BREACHED ON 2026-12-02! /// MAYDAY! BARRICADES BREACHED ON 2026-12-03! /// SECTOR 2026-12-04 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-05 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// RADAR CONTACT ON THE MOVE. WE NEED BACKUP AT THE NEXT CROSSROAD. ///
+            <animate attributeName="x" from="980" to="-7824" dur="48s" repeatCount="indefinite" />
+            MAYDAY! BARRICADES BREACHED ON 2026-11-22! /// CLOSE CALL ON 2026-11-23. PERIMETER BARELY SECURED. /// MAYDAY! BARRICADES BREACHED ON 2026-11-24! /// SECTOR 2026-11-25 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// HAND-TO-HAND COMBAT ON 2026-11-26. WE HOLD THE LINE. /// SECTOR 2026-11-27 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-11-28 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-29! /// SECTOR 2026-11-30 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// HAND-TO-HAND COMBAT ON 2026-12-01. WE HOLD THE LINE. /// MAYDAY! BARRICADES BREACHED ON 2026-12-02! /// SECTOR 2026-12-03 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-04 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-05 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-06 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// RADAR CONTACT ON THE MOVE. WE NEED BACKUP AT THE NEXT CROSSROAD. ///
         </text>
     </g>
     </svg>
