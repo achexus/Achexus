@@ -7,7 +7,7 @@
         .text-title { font-size: 22px; }
         .text-info { font-size: 14px; }
         .text-medal { font-size: 12px; }
-        .text-status { fill: #ff8c00; font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 14px; }
+        .text-status { fill: #39ff14; font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 14px; }
         .box-medal-earned { fill: rgba(57, 255, 20, 0.15); stroke: #39ff14; stroke-width: 1; }
         .box-medal-locked { fill: transparent; stroke: #1a4d1a; stroke-width: 1; stroke-dasharray: 4; }
         .intel-panel { fill: rgba(13, 17, 23, 0.8); stroke: #1a4d1a; stroke-width: 1; rx: 4; ry: 4; }
@@ -221,12 +221,12 @@
 <line x1="0" y1="732" x2="980" y2="732" class="scanline" />
 <line x1="0" y1="736" x2="980" y2="736" class="scanline" />
 <text x="25" y="40" class="text-neon text-title">ACHEXUS SURVIVAL SYSTEM [CLASSIC]</text>
-<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 112</text>
+<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 113</text>
 <text x="25" y="95" class="text-neon text-info">RANK         : UNRANKED (LVL 8)</text>
-<text x="450" y="75" class="text-neon text-info">TOTAL XP     : 40 XP</text>
+<text x="450" y="75" class="text-neon text-info">TOTAL XP     : 41 XP</text>
 <text x="450" y="95" class="text-neon text-info">STATUS       : 7 CLEARED / 23 INVADED</text>
 <rect x="25" y="115" width="930" height="30" class="intel-panel" />
-<text x="35" y="135" class="text-neon text-info">TODAY INTEL | INCOMING ZOMBIES: 4 | ELIMINATED: 1 | STATUS: <tspan class="text-status">BREACHED (ENGAGING)</tspan></text>
+<text x="35" y="135" class="text-neon text-info">TODAY INTEL | INCOMING ZOMBIES: 1 | ELIMINATED: 1 | STATUS: <tspan class="text-status">SECURE (CLEARED)</tspan></text>
 <rect x="25" y="165" width="20" height="20" class="past-0" />
 <rect x="25" y="189" width="20" height="20" class="past-0" />
 <rect x="25" y="213" width="20" height="20" class="past-0" />
@@ -566,7 +566,7 @@
 <rect x="529" y="333" width="20" height="20" class="past-1" />
 <rect x="529" y="357" width="20" height="20" class="past-1" />
 <rect x="529" y="381" width="20" height="20" class="past-1" />
-<rect x="529" y="405" width="20" height="20" class="game-invaded-1" />
+<rect x="529" y="405" width="20" height="20" class="past-1" />
 <rect x="529" y="429" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="453" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="477" width="20" height="20" class="game-invaded-1" />
@@ -596,8 +596,8 @@
 <rect x="625" y="381" width="20" height="20" class="game-invaded-1" />
 <rect x="625" y="405" width="20" height="20" class="game-survived-1" />
 <rect x="625" y="429" width="20" height="20" class="game-survived-3" />
-<rect x="625" y="453" width="20" height="20" class="game-invaded-1 current-day" />
-<rect x="625" y="477" width="20" height="20" class="fog-of-war" />
+<rect x="625" y="453" width="20" height="20" class="game-invaded-1" />
+<rect x="625" y="477" width="20" height="20" class="game-survived-1 current-day" />
 <rect x="649" y="333" width="20" height="20" class="fog-of-war" />
 <rect x="649" y="357" width="20" height="20" class="fog-of-war" />
 <rect x="649" y="381" width="20" height="20" class="fog-of-war" />
@@ -611,36 +611,33 @@
     </circle>
     <text x="718" y="189" class="text-neon text-medal">LIVE</text>
     
-        <rect x="700" y="205" width="245" height="114" fill="#050510" rx="4" ry="4" />
-        <g>
-            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-12; 0,0" dur="1.5s" repeatCount="indefinite" />
-            <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.7;0.8;1" dur="4s" repeatCount="indefinite" />
-            <circle cx="930" cy="265" r="15" fill="#a11b1b" opacity="0.6">
-                 <animate attributeName="cx" values="930;730" dur="4s" repeatCount="indefinite" />
-            </circle>
-            <circle cx="930" cy="265" r="9" fill="#d92525" opacity="0.9">
-                 <animate attributeName="cx" values="930;730" dur="4s" repeatCount="indefinite" />
-            </circle>
-        </g>
-        <g>
-            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="1.2s" repeatCount="indefinite" />
-            <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8;0.9;1" dur="5s" repeatCount="indefinite" />
-            <circle cx="910" cy="295" r="18" fill="#a11b1b" opacity="0.5">
-                 <animate attributeName="cx" values="910;730" dur="5s" repeatCount="indefinite" />
-            </circle>
-            <circle cx="910" cy="295" r="11" fill="#d92525" opacity="0.8">
-                 <animate attributeName="cx" values="910;730" dur="5s" repeatCount="indefinite" />
-            </circle>
-        </g>
-        <g stroke="#39ff14" stroke-width="1.5">
-            <animateTransform attributeName="transform" type="translate" values="0,0; 30,8; -20,-10; 0,0" dur="4s" repeatCount="indefinite" />
-            <circle cx="822.5" cy="260" r="45" fill="rgba(57,255,20,0.05)" />
-            <line x1="762.5" y1="260" x2="882.5" y2="260" />
-            <line x1="822.5" y1="200" x2="822.5" y2="320" />
-            <circle cx="822.5" cy="260" r="2" fill="#39ff14" stroke="none">
-                <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite" />
-            </circle>
-        </g>
+        <rect x="700" y="205" width="245" height="114" fill="#0d1117" rx="4" ry="4" />
+        <path d="M 700 235 L 945 235 M 700 270 L 945 270 M 700 305 L 945 305" stroke="#1a2332" stroke-width="4" />
+        <path d="M 750 205 L 750 319 M 820 205 L 820 319 M 890 205 L 890 319" stroke="#1a2332" stroke-width="4" />
+        
+        <rect x="710" y="210" width="30" height="20" fill="#1c3242" />
+        <rect x="760" y="210" width="50" height="20" fill="#050510" />
+        <rect x="830" y="210" width="50" height="20" fill="#1c3242" />
+        <rect x="900" y="210" width="40" height="20" fill="#050510" />
+        
+        <rect x="710" y="240" width="30" height="25" fill="#050510" />
+        <rect x="760" y="240" width="50" height="25" fill="#1c3242" />
+        <rect x="830" y="240" width="50" height="25" fill="#1c3242" />
+        <rect x="900" y="240" width="40" height="25" fill="#050510" />
+        
+        <rect x="710" y="275" width="30" height="25" fill="#1c3242" />
+        <rect x="760" y="275" width="50" height="25" fill="#050510" />
+        
+        <rect x="825" y="275" width="115" height="25" fill="rgba(57, 255, 20, 0.15)" stroke="#39ff14" stroke-width="1" />
+        <circle cx="840" cy="287" r="3" fill="#39ff14">
+            <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+        </circle>
+        <text x="885" y="291" class="text-neon" font-size="11" text-anchor="middle">SAFE ZONE</text>
+        
+        <line x1="700" y1="205" x2="700" y2="319" stroke="#39ff14" stroke-width="2" opacity="0.5">
+            <animate attributeName="x1" values="700;945;700" dur="5s" repeatCount="indefinite" />
+            <animate attributeName="x2" values="700;945;700" dur="5s" repeatCount="indefinite" />
+        </line>
         
     <rect x="690" y="337" width="265" height="164" class="intel-panel" />
     <text x="705" y="362" class="text-neon text-medal">LOCAL RADAR [50M RADIUS]</text>
@@ -654,18 +651,6 @@
         <animateTransform attributeName="transform" type="rotate" from="0 822.5 432" to="360 822.5 432" dur="3.5s" repeatCount="indefinite" />
     </g>
     
-        <circle cx="782.5" cy="397" r="4" fill="#d92525">
-            <animate attributeName="opacity" values="0;1;0" dur="3s" begin="0.0s" repeatCount="indefinite" />
-        </circle>
-        
-        <circle cx="857.5" cy="452" r="4" fill="#d92525">
-            <animate attributeName="opacity" values="0;1;0" dur="3s" begin="0.7s" repeatCount="indefinite" />
-        </circle>
-        
-        <circle cx="807.5" cy="477" r="4" fill="#d92525">
-            <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1.4s" repeatCount="indefinite" />
-        </circle>
-        
     <text x="25" y="525" class="text-neon text-medal">RANK PROGRESSION [ACTIVE &amp; UPCOMING]</text>
 <rect x="25" y="540" width="200" height="45" rx="3" ry="3" class="box-medal-locked" />
 <text x="35" y="558" class="text-dim text-medal">▲ SCAVENGER</text>
@@ -680,7 +665,7 @@
 <text x="710" y="558" class="text-dim text-medal">🛡️ VANGUARD</text>
 <text x="710" y="575" class="text-dim text-medal">[LOCKED: LVL 75]</text>
 <text x="25" y="625" class="text-neon text-info">SYSTEM UPGRADE PROGRESS</text>
-<text x="951" y="625" class="text-neon text-info" text-anchor="end">4 / 9 XP TO LVL 9</text>
+<text x="951" y="625" class="text-neon text-info" text-anchor="end">5 / 9 XP TO LVL 9</text>
 <rect x="25" y="632" width="926" height="20" fill="none" stroke="#1a4d1a" stroke-width="1.5" />
 <rect x="27" y="635" width="10" height="14" fill="#39ff14" />
 <rect x="39" y="635" width="10" height="14" fill="#39ff14" />
@@ -715,13 +700,22 @@
 <rect x="387" y="635" width="10" height="14" fill="#39ff14" />
 <rect x="399" y="635" width="10" height="14" fill="#39ff14" />
 <rect x="411" y="635" width="10" height="14" fill="#39ff14" />
-<rect x="423" y="635" width="10" height="14" fill="#39ff14">
+<rect x="423" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="435" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="447" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="459" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="471" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="483" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="495" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="507" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="519" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="531" y="635" width="10" height="14" fill="#39ff14">
     <animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite" />
 </rect>
 
         <text y="685" class="text-neon text-info">
-            <animate attributeName="x" from="980" to="-7728" dur="48s" repeatCount="indefinite" />
-            HAND-TO-HAND COMBAT ON 2026-11-26. WE HOLD THE LINE. /// SECTOR 2026-11-27 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-28! /// SECTOR 2026-11-29 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-11-30 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// CLOSE CALL ON 2026-12-01. PERIMETER BARELY SECURED. /// SECTOR 2026-12-02 OVERRUN. WE TOOK DOWN 2 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-03 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-12-04 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-05! /// SECTOR 2026-12-06 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-07! /// MAYDAY! BARRICADES BREACHED ON 2026-12-08! /// CLOSE CALL ON 2026-12-09. PERIMETER BARELY SECURED. /// TARGET PRACTICE AT SECTOR 2026-12-10. OVERWHELMING FIREPOWER USED. /// DO NOT LET THEM CROSS THE PERIMETER! HOLD THE LINE! ///
+            <animate attributeName="x" from="980" to="-7392" dur="46s" repeatCount="indefinite" />
+            MAYDAY! BARRICADES BREACHED ON 2026-11-27! /// SECTOR 2026-11-28 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// SECTOR 2026-11-29 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-30! /// CLOSE CALL ON 2026-12-01. PERIMETER BARELY SECURED. /// SECTOR 2026-12-02 OVERRUN. WE TOOK DOWN 2 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-03! /// MAYDAY! BARRICADES BREACHED ON 2026-12-04! /// SECTOR 2026-12-05 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-06! /// MAYDAY! BARRICADES BREACHED ON 2026-12-07! /// SECTOR 2026-12-08 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// HAND-TO-HAND COMBAT ON 2026-12-09. WE HOLD THE LINE. /// THREAT NEUTRALIZED ON 2026-12-10. NO CASUALTIES REPORTED. /// SECTOR 2026-12-11 OVERRUN. WE TOOK DOWN 2 BUT IT WAS NOT ENOUGH. /// ALL HOSTILES NEUTRALIZED. PATROLLING THE BORDERS. ///
         </text>
     </g>
     </svg>
