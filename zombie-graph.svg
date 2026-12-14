@@ -221,12 +221,12 @@
 <line x1="0" y1="732" x2="980" y2="732" class="scanline" />
 <line x1="0" y1="736" x2="980" y2="736" class="scanline" />
 <text x="25" y="40" class="text-neon text-title">ACHEXUS SURVIVAL SYSTEM [CLASSIC]</text>
-<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 114</text>
+<text x="25" y="75" class="text-neon text-info">SURVIVAL DAY : 115</text>
 <text x="25" y="95" class="text-neon text-info">RANK         : UNRANKED (LVL 9)</text>
-<text x="450" y="75" class="text-neon text-info">TOTAL XP     : 45 XP</text>
-<text x="450" y="95" class="text-neon text-info">STATUS       : 8 CLEARED / 22 INVADED</text>
+<text x="450" y="75" class="text-neon text-info">TOTAL XP     : 50 XP</text>
+<text x="450" y="95" class="text-neon text-info">STATUS       : 9 CLEARED / 21 INVADED</text>
 <rect x="25" y="115" width="930" height="30" class="intel-panel" />
-<text x="35" y="135" class="text-neon text-info">TODAY INTEL | INCOMING ZOMBIES: 2 | ELIMINATED: 2 | STATUS: <tspan class="text-status">SECURE (CLEARED)</tspan></text>
+<text x="35" y="135" class="text-neon text-info">TODAY INTEL | INCOMING ZOMBIES: 3 | ELIMINATED: 5 | STATUS: <tspan class="text-status">SECURE (CLEARED)</tspan></text>
 <rect x="25" y="165" width="20" height="20" class="past-0" />
 <rect x="25" y="189" width="20" height="20" class="past-0" />
 <rect x="25" y="213" width="20" height="20" class="past-0" />
@@ -561,7 +561,7 @@
 <rect x="505" y="381" width="20" height="20" class="past-1" />
 <rect x="505" y="405" width="20" height="20" class="past-1" />
 <rect x="505" y="429" width="20" height="20" class="past-1" />
-<rect x="505" y="453" width="20" height="20" class="game-invaded-1" />
+<rect x="505" y="453" width="20" height="20" class="past-1" />
 <rect x="505" y="477" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="333" width="20" height="20" class="game-invaded-1" />
 <rect x="529" y="357" width="20" height="20" class="game-invaded-1" />
@@ -591,8 +591,8 @@
 <rect x="601" y="429" width="20" height="20" class="game-survived-3" />
 <rect x="601" y="453" width="20" height="20" class="game-invaded-1" />
 <rect x="601" y="477" width="20" height="20" class="game-survived-4" />
-<rect x="625" y="333" width="20" height="20" class="game-survived-1 current-day" />
-<rect x="625" y="357" width="20" height="20" class="fog-of-war" />
+<rect x="625" y="333" width="20" height="20" class="game-survived-2" />
+<rect x="625" y="357" width="20" height="20" class="game-survived-3 current-day" />
 <rect x="625" y="381" width="20" height="20" class="fog-of-war" />
 <rect x="625" y="405" width="20" height="20" class="fog-of-war" />
 <rect x="625" y="429" width="20" height="20" class="fog-of-war" />
@@ -665,12 +665,52 @@
 <text x="710" y="558" class="text-dim text-medal">🛡️ VANGUARD</text>
 <text x="710" y="575" class="text-dim text-medal">[LOCKED: LVL 75]</text>
 <text x="25" y="625" class="text-neon text-info">SYSTEM UPGRADE PROGRESS</text>
-<text x="951" y="625" class="text-neon text-info" text-anchor="end">0 / 10 XP TO LVL 10</text>
+<text x="951" y="625" class="text-neon text-info" text-anchor="end">5 / 10 XP TO LVL 10</text>
 <rect x="25" y="632" width="926" height="20" fill="none" stroke="#1a4d1a" stroke-width="1.5" />
+<rect x="27" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="39" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="51" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="63" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="75" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="87" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="99" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="111" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="123" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="135" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="147" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="159" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="171" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="183" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="195" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="207" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="219" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="231" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="243" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="255" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="267" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="279" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="291" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="303" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="315" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="327" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="339" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="351" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="363" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="375" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="387" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="399" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="411" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="423" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="435" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="447" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="459" y="635" width="10" height="14" fill="#39ff14" />
+<rect x="471" y="635" width="10" height="14" fill="#39ff14">
+    <animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite" />
+</rect>
 
         <text y="685" class="text-neon text-info">
-            <animate attributeName="x" from="980" to="-7248" dur="45s" repeatCount="indefinite" />
-            SECTOR 2026-11-28 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-29! /// MAYDAY! BARRICADES BREACHED ON 2026-11-30! /// HAND-TO-HAND COMBAT ON 2026-12-01. WE HOLD THE LINE. /// MAYDAY! BARRICADES BREACHED ON 2026-12-02! /// SECTOR 2026-12-03 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-04! /// MAYDAY! BARRICADES BREACHED ON 2026-12-05! /// SECTOR 2026-12-06 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-07! /// SECTOR 2026-12-08 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// CLOSE CALL ON 2026-12-09. PERIMETER BARELY SECURED. /// THREAT NEUTRALIZED ON 2026-12-10. NO CASUALTIES REPORTED. /// MAYDAY! BARRICADES BREACHED ON 2026-12-11! /// THREAT NEUTRALIZED ON 2026-12-12. NO CASUALTIES REPORTED. /// SECTOR CLEAR. REBUILDING BARRICADES AND RESTOCKING SUPPLIES. ///
+            <animate attributeName="x" from="980" to="-7384" dur="46s" repeatCount="indefinite" />
+            SECTOR 2026-11-29 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-11-30! /// CLOSE CALL ON 2026-12-01. PERIMETER BARELY SECURED. /// MAYDAY! BARRICADES BREACHED ON 2026-12-02! /// MAYDAY! BARRICADES BREACHED ON 2026-12-03! /// SECTOR 2026-12-04 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// MAYDAY! BARRICADES BREACHED ON 2026-12-05! /// MAYDAY! BARRICADES BREACHED ON 2026-12-06! /// MAYDAY! BARRICADES BREACHED ON 2026-12-07! /// SECTOR 2026-12-08 OVERRUN. WE TOOK DOWN 1 BUT IT WAS NOT ENOUGH. /// CLOSE CALL ON 2026-12-09. PERIMETER BARELY SECURED. /// THREAT NEUTRALIZED ON 2026-12-10. NO CASUALTIES REPORTED. /// SECTOR 2026-12-11 OVERRUN. WE TOOK DOWN 2 BUT IT WAS NOT ENOUGH. /// TARGET PRACTICE AT SECTOR 2026-12-12. OVERWHELMING FIREPOWER USED. /// CLOSE CALL ON 2026-12-13. PERIMETER BARELY SECURED. /// SECTOR CLEAR. REBUILDING BARRICADES AND RESTOCKING SUPPLIES. ///
         </text>
     </g>
     </svg>
