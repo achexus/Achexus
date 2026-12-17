@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths-ignore:
-      - "zombie-graph.svg"
+      - "zombie-graph*.svg"
   schedule:
     - cron: "0 21 * * *"  # 00:00 Europe/Istanbul (UTC+3)
     - cron: "0 9 * * *"   # 12:00 Europe/Istanbul midday refresh
@@ -25,38 +25,44 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Generate Zombie Survival Graph
+      - name: Generate Zombie Survival Graph (Classic Auto Dark/Light)
         uses: achexus/github-zombie-graph@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           difficulty: normal
-          theme: classic
           timezone: Europe/Istanbul
           output_path: dist/zombie-graph.svg
 
-      - name: Publish SVG to orphan 'output' branch (zero fake commits on main)
+      - name: Publish SVGs to orphan 'output' branch (zero fake commits on main)
         run: |
           set -euo pipefail
-          NEW_SVG="$(pwd)/dist/zombie-graph.svg"
+          DIST_DIR="$(pwd)/dist"
           TMP_DIR="$(mktemp -d)"
 
-          # Skip push if the orphan 'output' branch already has the exact same SVG
+          CHANGED=0
           if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
             git fetch origin output --depth=1
-            if git show origin/output:zombie-graph.svg > "${TMP_DIR}/prev.svg" 2>/dev/null; then
-              if cmp -s "${TMP_DIR}/prev.svg" "${NEW_SVG}"; then
-                echo "[SKIP] zombie-graph.svg unchanged — skipping commit."
-                exit 0
+            for f in zombie-graph.svg zombie-graph-dark.svg zombie-graph-light.svg; do
+              if ! git show "origin/output:${f}" > "${TMP_DIR}/prev_${f}" 2>/dev/null || ! cmp -s "${TMP_DIR}/prev_${f}" "${DIST_DIR}/${f}"; then
+                CHANGED=1
+                break
               fi
-            fi
+            done
+          else
+            CHANGED=1
+          fi
+
+          if [ "${CHANGED}" -eq 0 ]; then
+            echo "[SKIP] Zombie SVGs unchanged — skipping commit."
+            exit 0
           fi
 
           cd "${TMP_DIR}"
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp "${NEW_SVG}" zombie-graph.svg
-          git add zombie-graph.svg
+          cp "${DIST_DIR}/zombie-graph.svg" "${DIST_DIR}/zombie-graph-dark.svg" "${DIST_DIR}/zombie-graph-light.svg" .
+          git add zombie-graph.svg zombie-graph-dark.svg zombie-graph-light.svg
           git commit -m "chore: update zombie survival graph"
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git push --force origin output
