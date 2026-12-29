@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="192" height="52" viewBox="0 0 192 52">
-<title>Open repository for order 02</title>
+<title>Open repository at table 03</title>
 <g shape-rendering="crispEdges">
 <path fill="#201729" d="M4 0h184v42h-5v5H9v-5H4z"/>
 <path fill="#bc6641" d="M6 1h180v39h-5v5H11v-5H6z"/>
 <path fill="#fff0ca" d="M6 1h180v35h-5v5H11v-5H6z"/>
-<path stroke="#bc6641" stroke-width="2" stroke-dasharray="4 4" d="M10 5H182M72 8v28"/>
-<path fill="#933f38" d="M15 9h50v27H15z"/>
-<path fill="#176456" d="M151 13h16v16h-4V20l-12 12-3-3 12-12h-9z"/>
+<path stroke="#bc6641" stroke-width="2" stroke-dasharray="4 4" d="M10 5H182M110 8v28"/>
+<path fill="#933f38" d="M118 9h50v27H15z"/>
+<path fill="#176456" d="M18 14h23v6H18zM21 21h4v10h-4zM34 21h4v10h-4z"/>
 </g>
 <g font-family="monospace" font-weight="bold" font-size="21" text-anchor="middle">
-<text x="40" y="30" fill="#fff0ca">#02</text>
-<text x="111" y="30" fill="#291f31">REPO</text>
+<text x="143" y="30" fill="#fff0ca">#03</text>
+<text x="75" y="30" fill="#291f31">TABLE</text>
 </g></svg>
