@@ -1,12 +1,12 @@
 <div align="center">
   <a href="https://achexus.github.io/PizzaGitHub/">
-    <img src="https://achexus.github.io/PizzaGitHub/night.gif?preview=5" width="768" alt="Enter the pizzeria" />
+    <img src="https://achexus.github.io/PizzaGitHub/night.gif?preview=7" width="768" alt="Enter the pizzeria" />
   </a>
   <br />
   <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="./eat-a-pizza.svg" width="33%" alt="Eat a pizza" /></a>
   <a href="https://achexus.github.io/PizzaGitHub/#pantry"><img src="./pantry.svg" width="33%" alt="Pantry" /></a>
   <br />
-  <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="https://achexus.github.io/PizzaGitHub/receipt.gif?layout=6" width="768" alt="Now serving · Browse all projects" /></a>
+  <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="https://achexus.github.io/PizzaGitHub/receipt.gif?layout=7" width="768" alt="Now serving · Browse all projects" /></a>
   <br />
   <a href="https://achexus.github.io/PizzaGitHub/orders/1.html"><img src="./table-1.svg" width="23%" alt="Open repository at table 01" /></a><a href="https://achexus.github.io/PizzaGitHub/orders/2.html"><img src="./table-2.svg" width="23%" alt="Open repository at table 02" /></a><a href="https://achexus.github.io/PizzaGitHub/orders/3.html"><img src="./table-3.svg" width="23%" alt="Open repository at table 03" /></a><a href="https://achexus.github.io/PizzaGitHub/orders/4.html"><img src="./table-4.svg" width="23%" alt="Open repository at table 04" /></a>
 </div>
