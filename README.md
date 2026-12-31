@@ -3,7 +3,7 @@
     <img src="https://achexus.github.io/PizzaGitHub/night.gif?preview=lokum1" width="99%" alt="Enter the pizzeria" />
   </a>
   <br />
-  <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="./eat-a-pizza.svg" width="33%" alt="Eat a pizza" /></a><a href="https://achexus.github.io/PizzaGitHub/?view=lokum"><img src="./pet-lokum.svg" width="33%" alt="Pet Lokum" /></a><a href="https://achexus.github.io/PizzaGitHub/#pantry"><img src="./pantry.svg" width="33%" alt="Pantry" /></a>
+  <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="./eat-a-pizza.svg" width="33%" alt="Eat a pizza" /></a><a href="https://achexus.github.io/PizzaGitHub/?pet=lokum"><img src="./pet-lokum.svg" width="33%" alt="Pet Lokum" /></a><a href="https://achexus.github.io/PizzaGitHub/#pantry"><img src="./pantry.svg" width="33%" alt="Pantry" /></a>
   <br />
   <a href="https://achexus.github.io/PizzaGitHub/#join"><img src="https://achexus.github.io/PizzaGitHub/orders/menu.png?v=1" width="99%" alt="Now serving · Browse all projects" /></a><br />
   <a href="https://achexus.github.io/PizzaGitHub/orders/1.html"><img src="https://achexus.github.io/PizzaGitHub/orders/1.gif?v=1" width="99%" alt="Open repository served at table 1" /></a><br />
